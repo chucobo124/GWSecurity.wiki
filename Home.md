@@ -7,9 +7,18 @@ https://www.facebook.com/events/923409224355993/947212765308972/
 本系統希望能夠幫助享實在電力，水力，風力，上面做一個電腦化的控制，從發電，控電到省電，都需要一整體的規劃，本系統為其輔助系統，當這些專案開發完畢，為開源系統，讓更多人可以使用，讓家家戶戶都可以方便節電，創造綠能的環境。
 
 ## 系統
-編寫語言：Ruby On Rails<br/>
-正式區機器：Linux /Ubuntu 14.10LST<br/>
-可執行的環境：Linux / Mac / Windows(建議安裝Vagrant https://www.vagrantup.com/)<br/>
+<blockquote>編寫語言：<br/></blockquote>
+-Ruby On Rails<br/>
+<blockquote>語言版本：<br/></blockquote>
+-Rails 4.2.0<br/>
+-ruby 2.1.5p273 (2014-11-13 revision 48405) [x86_64-darwin14.0]<br/>
+-Bundler version 1.9.6<br/>
+<blockquote>使用資料庫：<br/></blockquote>
+-PostgreSQL(9.4.1)<br/>
+<blockquote>正式區機器：<br/></blockquote>
+-Linux /Ubuntu 14.10LST<br/>
+<blockquote>可執行的環境：<br/></blockquote>
+-Linux / Mac / Windows(建議安裝Vagrant https://www.vagrantup.com/)<br/>
 
 ## 平台使用規則
 1. 開Issue 時，請注意命名規則 [類別]-[專案名稱] ，命名完請記得加上 Tag ，如果不知道它屬於哪個Tag 請直接標上Checking ，我們團隊閱讀完之後會將它分類清楚，請將你的Issue Assignee 給我 chucobo5219 。
