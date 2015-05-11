@@ -9,14 +9,13 @@ https://www.facebook.com/events/923409224355993/947212765308972/
 1. 開Issue 時，請注意命名規則 [類別]-[專案名稱] ，命名完請記得加上 Tag ，如果不知道它屬於哪個Tag 請直接標上Checking ，我們團隊閱讀完之後會將它分類清楚，請將你的Issue Assignee 給我 chucobo5219 。
 2. 如果有問題請到我們的Facebook 裡面留言，還沒確定的Issue 請不要亂發。
 3. 你是RoR新手嗎？ 請先閱讀此文件。
-    https://ihower.tw/rails4/         ->(Ihower 的RoR教學文件)
-    http://ruby-doc.org/              ->(Ruby Doc)
-    http://guides.rubyonrails.org/    ->(Rails Doc & Guide)
-    https://www.bloc.io/ruby-warrior/ ->(Ruby戰士 ps:有寫出絕招的人跟我私訊一下!，請打完第一階段再來打怪黑！～)
+* https://ihower.tw/rails4/         ->(Ihower 的RoR教學文件)
+* http://ruby-doc.org/              ->(Ruby Doc)
+* http://guides.rubyonrails.org/    ->(Rails Doc & Guide)
+* https://www.bloc.io/ruby-warrior/ ->(Ruby戰士 ps:有寫出絕招的人跟我私訊一下!，請打完第一階段再來打怪黑！～)
 4. 你是git 新手嗎？
-    http://pcottle.github.io/learnGitBranching/ ->(Learn Git 請打破關之後再來打怪喔～～)
+* http://pcottle.github.io/learnGitBranching/ ->(Learn Git 請打破關之後再來打怪喔～～)
 5. 你是前端新手嗎？
-    http://flukeout.github.io/ ->(一樣打破關再來)
-    http://www.w3schools.com/  ->(html Jquery Css javaScript)
-    ... 前端太多東西了
-
+* http://flukeout.github.io/ ->(一樣打破關再來)
+* http://www.w3schools.com/  ->(html Jquery Css javaScript)
+* ... 前端太多東西了
